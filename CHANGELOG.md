@@ -1,0 +1,9 @@
+# @mark1russell7/splay-react
+
+## 1.0.5
+
+### Patch Changes
+
+- 98f621a: An automated dependency update changes the shipped files, so this PATCH ships them.
+- 87d847d: An automated dependency update changes the shipped files, so this PATCH ships them.
+- f04b33c: An automated dependency update changes the shipped files, so this PATCH ships them.
