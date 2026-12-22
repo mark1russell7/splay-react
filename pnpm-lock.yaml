@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@mark1russell7/splay':
         specifier: ^0.2.0
-        version: 0.2.9
+        version: 0.2.12
       react:
         specifier: '>=18'
         version: 19.3.1
@@ -419,8 +419,8 @@ packages:
       react:
         optional: true
 
-  '@mark1russell7/splay@0.2.9':
-    resolution: {integrity: sha512-2i6+hUzgwG1inb4VojHGE5SSprOFihT8yzVB5XpZZWQuAR1P2hoXPqSo7BzodypmFjR4X3qB3THV/R/lKYVOuQ==}
+  '@mark1russell7/splay@0.2.12':
+    resolution: {integrity: sha512-ZdFMkeZqzSHHn9+IqIcNMsIn/KxPxgSlkewlOVsKzO2Iasmqgb/B/rn1dYDhp/0ZlAUIVbWl3X1RcapgpUD1dg==}
     engines: {node: '>=22'}
 
   '@mark1russell7/text@0.0.40':
@@ -1142,7 +1142,7 @@ snapshots:
       '@types/react': 19.3.3
       react: 19.3.1
 
-  '@mark1russell7/splay@0.2.9':
+  '@mark1russell7/splay@0.2.12':
     dependencies:
       '@mark1russell7/optional': 1.7.0
 
